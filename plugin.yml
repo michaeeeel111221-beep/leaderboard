@@ -1,0 +1,23 @@
+name: Playtime
+version: 1.1.0
+main: id.playtime.PlaytimePlugin
+api-version: "1.20"
+description: Pencatat statistik pemain (waktu main, death, kill, blok) dengan leaderboard.
+commands:
+  playtime:
+    description: Lihat statistik atau leaderboard
+    usage: /playtime [pemain|top [stat] [halaman]|reset <pemain>]
+    aliases: [pt, playtop]
+permissions:
+  playtime.use:
+    description: Lihat statistik sendiri
+    default: true
+  playtime.top:
+    description: Lihat leaderboard
+    default: true
+  playtime.others:
+    description: Lihat statistik pemain lain
+    default: true
+  playtime.reset:
+    description: Reset statistik pemain
+    default: op
